@@ -1,0 +1,16 @@
+{
+  "name": "tamtakos-bot",
+  "version": "1.0.0",
+  "description": "Tamtakos Bot - Private Discord user app with payment info commands",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  }
+}
